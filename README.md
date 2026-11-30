@@ -1,5 +1,24 @@
 # Emaki
 
+## Emaki is closed
+
+We are stopping work on Emaki. There will be no new releases or updates.
+
+To be honest, we no longer want to keep making Emaki in this form. It was conceived as a ready-made system you install from a USB stick, and it is built around one compositor: niri. It is tied to niri down to its name: an emaki is a Japanese picture scroll, like the strip of windows you scroll through in niri. And we no longer want to depend on a single compositor.
+
+We are not taking back what we wrote in PLANS.md. We will carry those ideas on, but under a different name.
+
+**If you have Emaki installed.** The mirrors keep working for now, and we will not shut anything down on purpose. But there will be no more updates from us. Arch itself will keep updating, and that causes two problems:
+
+- Our build of the shell is made for Qt 6.12. Even a minor Qt update can crash the panel.
+- When Arch moves to Qt 6.13, `sudo pacman -Syu` will stop with the error `breaks dependency 'qt6-base<6.13' required by quickshell-emaki` and will not update the system as long as Emaki's packages are installed.
+
+So if Emaki is your main system, it is better to move to another one ahead of time.
+
+Thank you to everyone who installed and tried Emaki.
+
+---
+
 Emaki is an Arch-based desktop built around **niri-emaki**, a fork of the
 [niri](https://github.com/niri-wm/niri) scrollable-tiling Wayland compositor, and its own
 [Quickshell](https://quickshell.org) shell. Warm colours, glass panels, and themes: one choice
