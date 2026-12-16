@@ -1,12 +1,14 @@
 # Emaki
 
-## Emaki is closed
+## Emaki is becoming MarmalaDE
 
-We are stopping work on Emaki. There will be no new releases or updates.
+When we closed Emaki, we promised to carry its ideas on under a different name. That name is **MarmalaDE**.
 
-To be honest, we no longer want to keep making Emaki in this form. It was conceived as a ready-made system you install from a USB stick, and it is built around one compositor: niri. It is tied to niri down to its name: an emaki is a Japanese picture scroll, like the strip of windows you scroll through in niri. And we no longer want to depend on a single compositor.
+MarmalaDE will be a desktop environment for Linux. You will install it on the system you already have, with no USB stick and no reinstalling. We are building it from Emaki's own parts: the bar, the launcher, Settings, and Programs & Updates. We will start with Arch and niri, but MarmalaDE will not be tied to either of them.
 
-We are not taking back what we wrote in PLANS.md. We will carry those ideas on, but under a different name.
+There is nothing to install yet. The link will appear here.
+
+Emaki itself stays closed: no new releases or updates.
 
 **If you have Emaki installed.** The mirrors keep working for now, and we will not shut anything down on purpose. But there will be no more updates from us. Arch itself will keep updating, and that causes two problems:
 
