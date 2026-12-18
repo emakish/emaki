@@ -1,10 +1,10 @@
 # Emaki
 
-## Emaki is becoming MarmalaDE
+## Emaki is becoming LIMMA
 
-When we closed Emaki, we promised to carry its ideas on under a different name. That name is **MarmalaDE**.
+When we closed Emaki, we promised to carry its ideas on under a different name. That name is **LIMMA**.
 
-MarmalaDE will be a desktop environment for Linux. You will install it on the system you already have, with no USB stick and no reinstalling. We are building it from Emaki's own parts: the bar, the launcher, Settings, and Programs & Updates. We will start with Arch and niri, but MarmalaDE will not be tied to either of them.
+LIMMA will be a desktop environment for Linux. You will install it on the system you already have, with no USB stick and no reinstalling. We are building it from Emaki's own parts: the bar, the launcher, Settings, and Programs & Updates. We will start with Arch and niri, but LIMMA will not be tied to either of them.
 
 There is nothing to install yet. The link will appear here.
 
